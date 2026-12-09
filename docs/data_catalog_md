@@ -1,1 +1,74 @@
+# Data Catalog: Gold Layer
 
+## Overview
+The Gold layer is the business-ready layer of the data warehouse. It exposes cleaned, integrated CRM and ERP data as a **star schema** (two dimension views and one fact view) for reporting and analytics.
+
+```
+gold.dim_customers ──┐
+                     ├── gold.fact_sales
+gold.dim_products  ──┘
+```
+
+---
+
+## 1. gold.dim_customers
+**Purpose:** One row per customer, combining CRM customer details with ERP demographic and location data.
+**Sources:** `silver.crm_cust_info`, `silver.erp_cust_az12`, `silver.erp_loc_a101`
+
+| Column | Data Type | Description |
+|---|---|---|
+| customer_key | INT | Surrogate key, unique for each customer row. Used to join to the fact table. |
+| customer_id | INT | Customer ID from the CRM system. |
+| customer_number | NVARCHAR(50) | Alphanumeric customer code (for example `AW00011000`), used to link CRM and ERP data. |
+| first_name | NVARCHAR(50) | Customer's first name. |
+| last_name | NVARCHAR(50) | Customer's last name. |
+| marital_status | NVARCHAR(50) | `Single`, `Married` or `n/a`. |
+| gender | NVARCHAR(50) | `Male`, `Female` or `n/a`. CRM value is used first; the ERP value fills gaps. |
+| create_date | DATE | Date the customer record was created. |
+| birthdate | DATE | Date of birth (`YYYY-MM-DD`). `NULL` if missing or invalid in the source. |
+| country | NVARCHAR(50) | Country of residence (for example `Germany`, `United States`), or `n/a`. |
+
+---
+
+## 2. gold.dim_products
+**Purpose:** One row per current product, with category details. Historical product versions are excluded.
+**Sources:** `silver.crm_prd_info`, `silver.erp_px_cat_g1v2`
+
+| Column | Data Type | Description |
+|---|---|---|
+| product_key | INT | Surrogate key, unique for each product row. Used to join to the fact table. |
+| product_id | INT | Product ID from the CRM system. |
+| product_number | NVARCHAR(50) | Alphanumeric product code, matches the product key in the sales data. |
+| product_name | NVARCHAR(50) | Descriptive product name. |
+| category_id | NVARCHAR(50) | Category code, used to link to the ERP category table. |
+| category | NVARCHAR(50) | Top-level product category (for example `Bikes`, `Components`). |
+| subcategory | NVARCHAR(50) | More detailed classification within the category. |
+| maintenance | NVARCHAR(50) | Whether the product requires maintenance (`Yes` / `No`). |
+| cost | INT | Product cost or base price, in whole currency units. `0` if missing in the source. |
+| product_line | NVARCHAR(50) | `Road`, `Mountain`, `Touring`, `Other Sales` or `n/a`. |
+| start_date | DATE | Date the current version of the product became available. |
+
+---
+
+## 3. gold.fact_sales
+**Purpose:** One row per sales order line, for sales analysis.
+**Source:** `silver.crm_sales_details`, joined to the two dimensions.
+
+| Column | Data Type | Description |
+|---|---|---|
+| order_number | NVARCHAR(50) | Sales order identifier (for example `SO43697`). |
+| product_key | INT | Foreign key to `gold.dim_products.product_key`. |
+| customer_key | INT | Foreign key to `gold.dim_customers.customer_key`. |
+| order_date | DATE | Date the order was placed. |
+| shipping_date | DATE | Date the order was shipped. |
+| due_date | DATE | Date payment was due. |
+| sales_amount | INT | Total sale value for the line (quantity × price), in whole currency units. |
+| quantity | INT | Number of units ordered. |
+| price | INT | Price per unit, in whole currency units. |
+
+---
+
+## Notes
+- All Gold objects are **views**, so they always reflect the latest Silver data.
+- Surrogate keys are generated with `ROW_NUMBER()`, so they can change if source rows are added or removed. Do not store them outside the warehouse.
+- Data quality rules (deduplication, standardisation, date conversion) are applied in the Silver layer.
