@@ -1,0 +1,171 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="7Aewfvy-oeOllR0NMXfh">
+    <mxGraphModel dx="2022" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="360" width="160" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;" value="Sources" vertex="1">
+          <mxGeometry height="60" width="120" x="100" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-14" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-15" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Folder_Blank.svg;points=[[0.5,0.083,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.554,0],[0.99,0.114,0],[0.987,0.996,0],[0.013,0.996,0],[0.013,0.004,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="49.29" x="135.36" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-19" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-21" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Folder_Blank.svg;points=[[0.5,0.083,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.554,0],[0.99,0.114,0],[0.987,0.996,0],[0.013,0.996,0],[0.013,0.004,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="49.29" x="135.36" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CRM" vertex="1">
+          <mxGeometry height="30" width="60" x="130.01" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ERP" vertex="1">
+          <mxGeometry height="30" width="60" x="130.01" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="360" width="160" x="310" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Bronze Layer" vertex="1">
+          <mxGeometry height="30" width="160" x="310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-30" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Crm_sales_details" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-31" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Crm_cust_info" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-32" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Crm_prd_info" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-13" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.071;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-33" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Erp_cust_az12" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-34" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Erp_Loc_a101" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" value="Erp_px_cat_g1v2" vertex="1">
+          <mxGeometry height="30" width="120" x="330" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-20" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.067;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="360" width="160" x="520" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Silver Layer" vertex="1">
+          <mxGeometry height="30" width="160" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-45" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.117;entryY=0.171;entryDx=0;entryDy=0;entryPerimeter=0;" target="ANJ_do-E-VNQ3807oOZN-38">
+          <mxGeometry relative="1" x="-0.2267" as="geometry">
+            <mxPoint x="730" y="169.99" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Crm_sales_details" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-47" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="ANJ_do-E-VNQ3807oOZN-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="190" />
+              <mxPoint x="715" y="190" />
+              <mxPoint x="715" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Crm_cust_info" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Crm_prd_info" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Erp_cust_az12" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Erp_Loc_a101" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="Erp_px_cat_g1v2" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-35" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.058;entryY=0.483;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ANJ_do-E-VNQ3807oOZN-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="360" width="160" x="750" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFE6CC,#FFD966);strokeColor=#d79b00;" value="Gold layer" vertex="1">
+          <mxGeometry height="30" width="160" x="750" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#F5F5F5,#FFE599);strokeColor=#666666;gradientColor=#b3b3b3;" value="fact_sales" vertex="1">
+          <mxGeometry height="30" width="120" x="770" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#F5F5F5,#FFE599);strokeColor=#666666;gradientColor=#b3b3b3;" value="dim_products" vertex="1">
+          <mxGeometry height="30" width="120" x="770" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#F5F5F5,#FFE599);strokeColor=#666666;gradientColor=#b3b3b3;" value="dim_customers" vertex="1">
+          <mxGeometry height="30" width="120" x="770" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-52" edge="1" parent="1" source="ANJ_do-E-VNQ3807oOZN-27" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;jumpStyle=gap;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4454" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="260" />
+            </Array>
+            <mxPoint x="720" y="280" as="sourcePoint" />
+            <mxPoint x="770" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-55" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;jumpStyle=gap;" target="ANJ_do-E-VNQ3807oOZN-40" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4454" as="geometry">
+            <Array as="points" />
+            <mxPoint x="660" y="341.5" as="sourcePoint" />
+            <mxPoint x="770" y="278.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-56" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.117;entryY=0.926;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=gap;" target="ANJ_do-E-VNQ3807oOZN-39" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0101" as="geometry">
+            <Array as="points" />
+            <mxPoint x="660" y="235" as="sourcePoint" />
+            <mxPoint x="710" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ANJ_do-E-VNQ3807oOZN-57" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.092;entryY=1.167;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=gap;" target="ANJ_do-E-VNQ3807oOZN-39" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0101" as="geometry">
+            <Array as="points" />
+            <mxPoint x="660" y="377" as="sourcePoint" />
+            <mxPoint x="784" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

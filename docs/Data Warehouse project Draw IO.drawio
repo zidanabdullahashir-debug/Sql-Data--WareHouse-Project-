@@ -1,0 +1,167 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="DZl8uqKt9puCaT6WOlZf">
+    <mxGraphModel dx="3085" dy="2508" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VLFAooE-La4m_E_xVDlB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=light-dark(#660000,#8C8282);" value="" vertex="1">
+          <mxGeometry height="845" width="260" x="-180" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;sources&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-110" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=light-dark(#660000,#8C8282);" value="" vertex="1">
+          <mxGeometry height="880" width="1010" x="125.23" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;DWH&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="-25" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=light-dark(#660000,#8C8282);" value="" vertex="1">
+          <mxGeometry height="795" width="308" x="1240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;Consume&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1344" y="42.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=light-dark(#e3c800, #b67820);strokeColor=none;fontColor=#000000;" value="Bronze Layer" vertex="1">
+          <mxGeometry height="40" width="300" x="168.23" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=none;strokeColor=#B09500;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="747.5" width="290" x="180" y="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=light-dark(#eeeeee, #6f6767);strokeColor=#36393d;" value="Silver" vertex="1">
+          <mxGeometry height="40" width="274.46" x="530" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=none;strokeColor=#B09500;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="734" width="276.46" x="528" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=light-dark(#FFF726, #ccb72e);" value="Gold" vertex="1">
+          <mxGeometry height="40" width="230" x="850" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=none;strokeColor=#B09500;fontColor=#000000;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Business ready Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="734" width="220" x="860" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-16" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Folder_Blank.svg;points=[[0.5,0.083,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.554,0],[0.99,0.114,0],[0.987,0.996,0],[0.013,0.996,0],[0.013,0.004,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.00000000000001" width="69" x="-84.5" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-17" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/File.svg;points=[[0.5,0.003,0],[0.5,0.998,0],[0,0.5,0],[1,0.5,0],[0.984,0.32,0],[0.993,0.985,0],[0.007,0.985,0],[0.007,0.015,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="32.46" x="-47.96" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-21" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Folder_Blank.svg;points=[[0.5,0.083,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.554,0],[0.99,0.114,0],[0.987,0.996,0],[0.013,0.996,0],[0.013,0.004,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.00000000000001" width="69" x="-80" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-23" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/File.svg;points=[[0.5,0.003,0],[0.5,0.998,0],[0,0.5,0],[1,0.5,0],[0.984,0.32,0],[0.993,0.985,0],[0.007,0.985,0],[0.007,0.015,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="32.46" x="-43.459999999999994" y="317.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CRM" vertex="1">
+          <mxGeometry height="30" width="60" x="-80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ERP" vertex="1">
+          <mxGeometry height="30" width="60" x="-75.5" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5609" as="geometry">
+            <Array as="points">
+              <mxPoint x="84.5" y="450.2" />
+              <mxPoint x="-165.5" y="450.2" />
+            </Array>
+            <mxPoint x="-47.64" y="450" as="sourcePoint" />
+            <mxPoint x="-175.5" y="457.7166666666667" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Object Type:Csv&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 15px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Files&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Interface;files in Folder&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="-170" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-30" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/database.svg;points=[[0.502,0.047,0],[0.505,0.953,0],[0,0.5,0],[1,0.5,0],[0.95,0.176,0],[0.952,0.807,0],[0.058,0.817,0],[0.053,0.176,0]];labelPerimeter=1;labelBackgroundColor=#ffe6cc;labelBorderColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="81.08" x="293.92" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-31" parent="1" style="shape=mxgraph.arrows.arrow_right;html=1;verticalLabelPosition=bottom;verticalAlign=top;strokeWidth=2;strokeColor=#000000;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="52" width="97" x="50" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-32" parent="1" style="shape=mxgraph.arrows.arrow_right;html=1;verticalLabelPosition=bottom;verticalAlign=top;strokeWidth=2;strokeColor=#000000;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="60" x="470" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-34" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/database.svg;points=[[0.502,0.047,0],[0.505,0.953,0],[0,0.5,0],[1,0.5,0],[0.95,0.176,0],[0.952,0.807,0],[0.058,0.817,0],[0.053,0.176,0]];labelPerimeter=1;labelBackgroundColor=#ffe6cc;labelBorderColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="81.08" x="625.69" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-35" parent="1" style="shape=mxgraph.arrows.arrow_right;html=1;verticalLabelPosition=bottom;verticalAlign=top;strokeWidth=2;strokeColor=#000000;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="60" x="804.46" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-36" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/database.svg;points=[[0.502,0.047,0],[0.505,0.953,0],[0,0.5,0],[1,0.5,0],[0.95,0.176,0],[0.952,0.807,0],[0.058,0.817,0],[0.053,0.176,0]];labelPerimeter=1;labelBackgroundColor=#ffe6cc;labelBorderColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="81.08" x="924.46" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1.017;entryY=0.403;entryDx=0;entryDy=0;entryPerimeter=0;" target="VLFAooE-La4m_E_xVDlB-10" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.322" as="geometry">
+            <Array as="points" />
+            <mxPoint x="180" y="399.995" as="sourcePoint" />
+            <mxPoint x="380" y="399.995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Object&lt;/b&gt; &lt;b&gt;Type&lt;/b&gt;:Table&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Load:&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;font style=&quot;&quot;&gt;Batc&lt;/font&gt;h Processing&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Full Load Truncate and Insert&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="190" x="185" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;align=left;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;No transformations&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Data Model: None(as-is)&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="308" x="180" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-48" edge="1" parent="1" source="VLFAooE-La4m_E_xVDlB-13" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.017;exitY=0.549;exitDx=0;exitDy=0;entryX=1.015;entryY=0.547;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="VLFAooE-La4m_E_xVDlB-13" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5123" as="geometry">
+            <Array as="points" />
+            <mxPoint x="625.77" y="500.32" as="sourcePoint" />
+            <mxPoint x="788.0399999999995" y="499.68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;strokeColor=none;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Object Type&lt;/b&gt; :Tables&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="154.46" x="540" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;strokeColor=none;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Load:&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Batch Processing&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Full Load&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Truncate &amp;amp; Insert&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="154.46" x="553" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;strokeColor=none;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Transformations:&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data cleaning&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Standardization&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Normalization&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Derived Columns&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Enrichment&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Data Model &lt;/b&gt;:None (as-is)&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="274.46" x="553" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-60" edge="1" parent="1" source="VLFAooE-La4m_E_xVDlB-15" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.03;exitY=0.595;exitDx=0;exitDy=0;entryX=1.005;entryY=0.595;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="VLFAooE-La4m_E_xVDlB-15" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6305" as="geometry">
+            <Array as="points" />
+            <mxPoint x="832" y="522" as="sourcePoint" />
+            <mxPoint x="1108" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;strokeColor=none;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Object Type&lt;/b&gt; :Tables&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;No Load&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Transformations:&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Integrations&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Aggregations&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Business Logics&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Data Model :&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Star Schema&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Flat Table&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Aggregated Table&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="154.46" x="864.46" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-65" edge="1" parent="1" source="VLFAooE-La4m_E_xVDlB-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VLFAooE-La4m_E_xVDlB-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Raw&lt;/font&gt; &lt;font style=&quot;font-size: 15px;&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="274" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Cleaned,Standardized Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="607.23" y="307.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Business ready Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="910" y="307.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-69" parent="1" style="shape=mxgraph.arrows.arrow_right;html=1;verticalLabelPosition=bottom;verticalAlign=top;strokeWidth=2;strokeColor=#000000;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="130" x="1110" y="327.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-72" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/analytics/Power_BI_Embedded.svg;points=[[0.777,0,0],[0.5,1,0],[0.038,0.5,0],[1,0.5,0],[0.993,0.018,0],[0.993,0.982,0],[0.007,0.982,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="105.05" width="78.79" x="1364.6100000000001" y="120.95" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-73" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.havip_high-availability_virtual_ip_address;perimeter=ellipsePerimeter;" value="" vertex="1">
+          <mxGeometry height="97" width="97" x="1355.5" y="327.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-74" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.machine_learning;" value="" vertex="1">
+          <mxGeometry height="105.05" width="104.42" x="1351.8" y="545.95" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;BI &amp;amp; Reporting&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1344" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;strokeColor=none;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;AD -Hoc SQL Queries&amp;nbsp; &lt;/font&gt;&amp;nbsp; &amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1344" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="VLFAooE-La4m_E_xVDlB-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Machine Learning&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1336.22" y="670" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
